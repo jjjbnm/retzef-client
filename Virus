@@ -1,3 +1,29 @@
-steal user ip
-tell user
-fake steeling ip
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function hack() {
+  console.log("[+] Establishing connection...");
+  await sleep(1500);
+
+  console.log("[+] Scanning network...");
+  await sleep(2000);
+
+  console.log("[+] Locating target...");
+  await sleep(1500);
+
+  console.log("[+] Opening data channels...");
+  await sleep(2000);
+
+  console.log("[+] Reading simulated credentials...");
+  await sleep(2000);
+
+  console.log("[+] Transferring data...");
+  for (let i = 0; i <= 100; i += 10) {
+    console.log(`[+] Transfer progress: ${i}%`);
+    await sleep(500);
+  }
+
+  console.log("[+] ACCESS GRANTED");
+}
+
+hack();
